@@ -1,0 +1,14 @@
+# Compiled binaries & debug symbols
+*.exe
+*.pdb
+*.dll
+
+# Visual Studio / IDE / OS artifacts
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
