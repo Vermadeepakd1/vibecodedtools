@@ -28,15 +28,20 @@ A lightweight Windows 11 system tray utility that lets you dim your screen **bel
 - Windows 10 / Windows 11 (`.NET Framework 4.8` and `csc.exe`, both built into Windows)
 - No Visual Studio, .NET SDK, or NuGet packages required
 
-## Build & Run
+## Download & Run
+
+1. Download **`NightDimmer.exe`** from the [Releases](https://github.com/Vermadeepakd1/vibecodedtools/releases) page.
+2. Double-click `NightDimmer.exe` to start it.
+3. *(Optional)* In the bottom-right Windows taskbar tray, click the `^` overflow arrow and drag the **gold crescent moon** icon onto your taskbar next to the Quick Settings (Wi-Fi / Volume / Battery) icon for one-click access.
+4. *(Optional)* Toggle **Start automatically with Windows** inside the flyout.
+
+## Build from Source
 
 ```powershell
 cd NightDimmer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 .\NightDimmer.exe
 ```
-
-> **Tip:** In the bottom-right Windows taskbar tray, click the `^` overflow arrow and drag the **gold crescent moon** icon onto your taskbar next to the Quick Settings (Wi-Fi / Volume / Battery) icon for one-click access.
 
 ## Project Files
 

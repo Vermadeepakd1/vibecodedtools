@@ -13,7 +13,10 @@ A Windows 11 system tray utility that dims your laptop screen **below the hardwa
 - **Brightness key & hotkey support:** intercepts HID Consumer Control / ASUS WMI (`AsusAtkWmiEvent`) brightness keys past `0%`, plus global hotkeys (`Ctrl+Alt+Up/Down`, `Ctrl+Alt+N`, `Ctrl+Alt+0`)
 - **Zero external dependencies:** compiles directly using Windows' built-in `.NET Framework 4.8` C# compiler (`csc.exe`)
 
-#### Quick Start
+#### Download & Run
+Download the latest pre-built `NightDimmer.exe` from the [GitHub Releases](https://github.com/Vermadeepakd1/vibecodedtools/releases) page and run it directly — no installation or dependencies required.
+
+#### Build from Source
 ```powershell
 git clone https://github.com/Vermadeepakd1/vibecodedtools.git
 cd vibecodedtools\NightDimmer
