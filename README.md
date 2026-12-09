@@ -4,7 +4,7 @@ A collection of lightweight, dependency-free Windows desktop utilities.
 
 ## Tools
 
-### [NightDimmer](./NightDimmer)
+### 1. [NightDimmer](./NightDimmer)
 A Windows 11 system tray utility that dims your laptop screen **below the hardware minimum (`0%`)** for comfortable late-night studying.
 
 - **Windows 11 Quick Settings-style flyout** with a dual-zone active-fill slider (`100%` hardware brightness down to `-85%` extra night dimming)
@@ -22,4 +22,21 @@ git clone https://github.com/Vermadeepakd1/vibecodedtools.git
 cd vibecodedtools\NightDimmer
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 .\NightDimmer.exe
+```
+
+---
+
+### 2. [ClaudeNotify](./ClaudeNotify)
+Smart Windows Toast notifications, custom sound alerts, spoken permission prompts, and click-to-focus support for **Claude Code**.
+
+- **Clickable Windows Toasts:** shows project name, Git branch, turn duration, and reply/tool summary — clicking focuses your editor or terminal (`claude-focus://`)
+- **Focus & duration awareness:** automatically mutes sounds when your editor is already focused or for quick `< 5s` turns
+- **Urgent TTS voice alerts:** speaks `PermissionRequest` prompts aloud using Windows Speech Synthesis (`System.Speech`)
+- **One-command setup:** merges hooks safely into `%USERPROFILE%\.claude\settings.json` with automatic backup
+
+#### Quick Install
+```powershell
+git clone https://github.com/Vermadeepakd1/vibecodedtools.git
+cd vibecodedtools\ClaudeNotify
+powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
